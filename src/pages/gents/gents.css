@@ -1,0 +1,70 @@
+.gents {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.gents h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.gents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.gents-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 15px;
+  transition: transform 0.3s;
+  position: relative;
+}
+
+.gents-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.gents-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.gents-card h3 {
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+.gents-card p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.add-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: black;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  opacity: 0;
+  transition: 0.3s;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.gents-card:hover .add-btn {
+  opacity: 1;
+}
